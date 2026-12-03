@@ -9,10 +9,3 @@ site:
       default: true
       content:
         directory: ./
-    - type: space
-      key: space-1
-      title: RTCore64.sys
-      path: rtcore64.sys
-      draft: true
-      content:
-        directory: ./rtcore64.sys
