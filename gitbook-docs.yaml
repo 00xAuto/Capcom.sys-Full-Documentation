@@ -3,9 +3,17 @@ site:
   title: 0xAuto Docs
   structure:
     - type: space
-      key: docs
-      title: Documentation
-      path: docs
-      default: true
+      key: capcom
+      title: Capcom.sys — CVE-2016-7255
+      content:
+        directory: ./
+    - type: space
+      key: dell
+      title: dbutil_2_3.sys — CVE-2021-21551
+      content:
+        directory: ./
+    - type: space
+      key: rtcore
+      title: RTCore64.sys — CVE-2019-16098
       content:
         directory: ./
