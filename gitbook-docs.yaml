@@ -1,0 +1,5 @@
+spaces:
+  - ref: default
+    root: ./
+    structure:
+      readme: README.md
