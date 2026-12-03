@@ -1,6 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  spaces:
-    - ref: default
-      root: ./
-      structure:
-        readme: README.md
+  title: 0xAuto Docs
+  structure:
+    - type: space
+      key: docs
+      title: Documentation
+      path: docs
+      default: true
+      content:
+        directory: ./
