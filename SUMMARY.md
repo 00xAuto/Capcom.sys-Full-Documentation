@@ -3,12 +3,12 @@
 * [Home](README.md)
 
 ## Kernel
-* [Capcom.sys — CVE-2016-7255: SMEP Bypass](kernel/capcom-sys-cve-2016-7255.md)
-* [dbutil_2_3.sys — CVE-2021-21551: Memmove](kernel/dbutil-cve-2021-21551.md)
-* [RTCore64.sys — CVE-2019-16098: Data Only Attack](kernel/rtcore64-cve-2019-16098.md)
-* [FortiShield.sys — CVE-2015-5736: Calling User Input](kernel/fortishield-cve-2015-5736.md)
-* [HEVD — Write What Where → LPE](kernel/hevd-www-lpe.md)
-* [HEVD — UAF Pool Exploitation](kernel/hevd-uaf-pool.md)
+* [Capcom.sys — CVE-2016-7255: SMEP Bypass](https://github.com/00xAuto/Capcom.sys-Full-Documentation)
+* [dbutil_2_3.sys — CVE-2021-21551: Memmove](https://github.com/00xAuto/dbutil-2-3-CVE-2021-21551-Documentation)
+* [RTCore64.sys — CVE-2019-16098: Data Only Attack](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup)
+* [FortiShield.sys — CVE-2015-5736: Calling User Input](https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736)
+* [HEVD — Write What Where → LPE](https://github.com/00xAuto/HEVD-Write-What-Where)
+* [HEVD — UAF Pool Exploitation]([kernel/hevd-uaf-pool.md](https://github.com/00xAuto/HEVD-UAF))
 
 ## Heap
 * [Trick Or Deal — UAF](heap/trick-or-deal-uaf.md)
