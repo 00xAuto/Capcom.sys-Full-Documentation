@@ -642,7 +642,7 @@ int main() {
 
 using my compiler `cl start.c` and transfering it to my victim, we spawn a system shell :
 
-<img width="518" height="320" alt="image" src="https://github.com/user-attachments/assets/1b267ddd-881f-4e54-a405-b392bac5df2b" />
+<img width="549" height="318" alt="image" src="https://github.com/user-attachments/assets/7ce4313b-f497-4f4d-af59-d34c6cc72e4f" />
 
 W00t! W00t!
 
